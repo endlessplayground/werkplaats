@@ -148,6 +148,9 @@
     - name: Brood Ekoplaza
       voorraad: 1
       eenheid: stuk
+    - name: Wraps (rest)
+      voorraad: 1
+      eenheid: pak
 
 - category: Gangkast
   products:
