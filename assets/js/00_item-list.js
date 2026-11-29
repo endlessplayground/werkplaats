@@ -345,12 +345,12 @@ function processPantryTransfer() {
         const clearButton = document.createElement("button");
         clearButton.type = "button";
         clearButton.className = "item-clear-list-button";
-        clearButton.textContent = "Maak de hele lijst leeg";
+        clearButton.textContent = "Wis de lijst";
 
         clearButton.addEventListener("click", () => {
             if (!items.length) return;
 
-            if (!confirm("Weet je zeker dat je de hele lijst wilt leegmaken?")) {
+            if (!confirm("Weet je het zeker?")) {
                 return;
             }
 
