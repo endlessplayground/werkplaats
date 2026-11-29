@@ -342,7 +342,7 @@
       eenheid: zak
     - name: Toiletpapier
       voorraad: 1
-      eenheid: zak
+      eenheid: pak
     - name: Handzeep
       voorraad: 1
       eenheid: zak
@@ -474,6 +474,9 @@
       eenheid: zak
     - name: Kokos
       voorraad: 2
+      eenheid: zak
+    - name: Hazelnoten
+      voorraad: 1
       eenheid: zak
     - name: Tarwekiemen
       voorraad: 3
