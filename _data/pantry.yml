@@ -98,7 +98,7 @@
       voorraad: 1
       eenheid: pak
     - name: Kwark
-      voorraad: 1
+      voorraad: 2
       eenheid: beker
     - name: Yoghurt
       voorraad: 1
@@ -143,7 +143,7 @@
       voorraad: 4
       eenheid: moot
     - name: Eieren
-      voorraad: 20
+      voorraad: 15
       eenheid: stuk
     - name: Brood Ekoplaza
       voorraad: 1
