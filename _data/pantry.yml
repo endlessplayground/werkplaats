@@ -121,6 +121,9 @@
     - name: Zoete aardappel
       voorraad: 1
       eenheid: zak
+    - name: Italiaanse kruiden
+      voorraad: 1
+      eenheid: zakje
     - name: Limoenblad
       voorraad: 1
       eenheid: zakje
@@ -487,6 +490,12 @@
     - name: Paddenstoel
       voorraad: 1
       eenheid: zak
+    - name: Olijven
+      voorraad: 3
+      eenheid: potje
+    - name: Gedr.toaat
+      voorraad: 1
+      eenheid: zakje
     - name: Koek/kruidnoten
       voorraad: 1
       eenheid: zak
