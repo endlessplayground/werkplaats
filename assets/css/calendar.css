@@ -103,9 +103,10 @@
     background: #27e6d3;
 }
 
-.calendar-slot.social {
-    background: #fa1c80;
+.calendar-slot.rest {
+    background: #fff539;
 }
+
 
 .calendar-slot:last-child {
     height: 16px;
