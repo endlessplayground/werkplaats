@@ -239,16 +239,16 @@
 - category: Gedroogd, noten, zaden etc.
   products:
     - name: Pasta penne
-      voorraad: 1
+      voorraad: 2
       eenheid: zak
     - name: Pasta fussili
-      voorraad: 1
+      voorraad: 2
       eenheid: zak
     - name: Pasta macaroni
-      voorraad: 1
+      voorraad: 2
       eenheid: zak
     - name: Lasagne vellen
-      voorraad: 1
+      voorraad: 2
       eenheid: pak
     - name: Rijst
       voorraad: 1
@@ -421,6 +421,9 @@
     - name: Notenpasta
       voorraad: 2
       eenheid: pot
+    - name: Pindasaus
+      voorraad: 2
+      eenheid: bakjes
     - name: Masala, gestampt
       voorraad: 1
       eenheid: potje
@@ -439,3 +442,48 @@
     - name: Baking soda 2
       voorraad: 1
       eenheid: blikje
+
+- category: Opmaken
+  products:
+    - name: Sojabonen
+      voorraad: 3
+      eenheid: zak
+    - name: Mungbonen
+      voorraad: 1
+      eenheid: zak
+    - name: Erwten
+      voorraad: 0.5
+      eenheid: zak
+    - name: Black eyed beans
+      voorraad: 0.5
+      eenheid: zak
+    - name: Bruine bonen
+      voorraad: 1
+      eenheid: zak
+    - name: Linzen
+      voorraad: 3
+      eenheid: zak
+    - name: Quinoa
+      voorraad: 3
+      eenheid: zak
+    - name: Zilvervl.rijst
+      voorraad: 0.5
+      eenheid: zak
+    - name: Zwarte rijst
+      voorraad: 0.5
+      eenheid: zak
+    - name: Kokos
+      voorraad: 2
+      eenheid: zak
+    - name: Tarwekiemen
+      voorraad: 3
+      eenheid: zak
+    - name: Graanvlokken
+      voorraad: 3
+      eenheid: zak
+    - name: Paddenstoel
+      voorraad: 1
+      eenheid: zak
+    - name: Koek/kruidnoten
+      voorraad: 1
+      eenheid: zak
