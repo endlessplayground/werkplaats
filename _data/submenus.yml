@@ -92,8 +92,9 @@ eruit:
     up: true
 
 notities:
-  - title: Web edit 
+  - title: No tities 
     url: /07/07_notes-web/
+    up: true
   - title: Idee ën
     url: /07/07_notes-ideeen/
   - title: Nog iets
