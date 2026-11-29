@@ -20,7 +20,8 @@ window.itemListConfig = {
     textOnlyCategories: [],
 
     categories: {
-        "": [], 
+        "Ideeën": [], 
+        "Aantekeningen": [], 
     }
 };
 </script>
