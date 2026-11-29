@@ -32,7 +32,7 @@ window.itemListConfig = {
 "Per dag…": [
     "Maandag", "Mail 1",
     "__DIVIDER__",
-    "Dinsdag", "Planten 1", "Voorraadlijst",
+    "Dinsdag", "Planten 1", "Voorraadlijst", "Ontbijt 1",
     "__DIVIDER__",
     "Woensdag", "Mail 2",
     "__DIVIDER__",
@@ -42,7 +42,7 @@ window.itemListConfig = {
     "__DIVIDER__",
     "Zaterdag", "Werktas",
     "__DIVIDER__",
-    "Zondag", "Rondom bank",
+    "Zondag", "Rondom bank", "Ontbijt 2",
     "__DIVIDER__",
     "Extra…"
     ]
