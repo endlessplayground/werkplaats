@@ -490,7 +490,7 @@
     - name: Graanvlokken
       voorraad: 3
       eenheid: zak
-    - name: Paddenstoel
+    - name: Paddenstoelen
       voorraad: 1
       eenheid: zak
     - name: Olijven
