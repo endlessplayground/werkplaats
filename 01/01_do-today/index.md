@@ -39,11 +39,13 @@ window.itemListConfig = {
     "Was",
     "Planten",
     "🧩",
-    "Afwas 2"
+    "Afwas 2",
+    "__DIVIDER__",
+    "Plus!", "Mail", "Planten", "Rondom bed", "Werktas", "Rondom bank", "Bed verschonen", "Trappen en vloeren", "Koelkast", "Vriezer"
 ],
 "Extra…": [    
     "Plus!", "Mail", "Planten", "Voorraadlijst",
-    "Markt", "Rondom bed", "Werktas", "Rondom bank", "Bed verschonen", "Koelkast", "Trappen en vloeren", "Vriezer"
+    "Rondom bed", "Werktas", "Rondom bank", "Bed verschonen", "Koelkast", "Trappen en vloeren", "Vriezer"
 ],
 "Later…": ["En!", "HR: Vrije dagen VdV?!", "Beschikbaarheid HS", "Pakketje terugbrengen", "Bed verschonen + elektrische deken", "Voorradenlijst"
 ]
