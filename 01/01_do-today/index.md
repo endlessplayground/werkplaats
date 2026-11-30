@@ -34,11 +34,13 @@ window.itemListConfig = {
     "Vuilnis",
     "Boodschappen",
     "Klusje",
+    "Praktisch en Admin",
     "__DIVIDER__",
     "Middag",
     "Was",
     "Planten",
     "🧩",
+    "😁",
     "Afwas 2",
     "__DIVIDER__",
     "Plus!", "Mail", "Planten", "Rondom bed", "Werktas", "Rondom bank", "Bed verschonen", "Trappen en vloeren", "Koelkast", "Vriezer"
