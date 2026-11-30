@@ -140,7 +140,7 @@
       voorraad: 2
       eenheid: stuk
     - name: Zalm
-      voorraad: 4
+      voorraad: 8
       eenheid: moot
     - name: Eieren
       voorraad: 15
@@ -344,7 +344,7 @@
       voorraad: 1
       eenheid: reep
     - name: Kamille
-      voorraad: 1
+      voorraad: 2
       eenheid: zak
     - name: Toiletpapier
       voorraad: 1
