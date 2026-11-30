@@ -71,11 +71,10 @@ window.itemListConfig = {
     ],
 
     "Zelf maken": [
-    "Brood", "Dressing", "Notenpasta", "Masala, gestampt", "Chilivlokken", "Peper", "Gesn.groenten", "Baking soda 1", "Baking soda 2"
+    "Brood", "Dressing", "Notenpasta", "Pindasaus", "Masala, gestampt", "Chilivlokken", "Peper gemalen", "Gesn.groenten", "Baking soda 1", "Baking soda 2"
     ],
 
     "Rest": [
-        "Brood", "Dressing", "Notenpasta", "Masala, gestampt", "Chilivlokken", "Peper", "Gesneden groenten"
     ]
 }
 };
