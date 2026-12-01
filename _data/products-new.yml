@@ -1,0 +1,1569 @@
+products:
+
+  # ==================================================
+  # KOELKAST EN VRIEZER
+  # ==================================================
+
+  - name: Uien
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: zak
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Groenten & fruit
+
+  - name: Knoflook
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 3
+      eenheid: bol
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Groenten & fruit
+
+  - name: Gember
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: knol
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Groenten & fruit
+
+  - name: Pepertje
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: stuk
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Groenten & fruit
+
+  - name: Avocado
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 5
+      eenheid: stuk
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Overig
+
+  - name: Peen / wortel
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 2
+      eenheid: zak
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Groenten & fruit
+
+  - name: Pompoen
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: stuk
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Groenten & fruit
+
+  - name: Aardappelen
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: zak
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Groenten & fruit
+
+  - name: Paprika rood
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 4
+      eenheid: stuk
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Groenten & fruit
+
+  - name: Paprika groen
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 2
+      eenheid: stuk
+      frequency: wekelijks
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Lente-ui
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: bos
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Groenten & fruit
+
+  - name: Witlof
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 3
+      eenheid: stuk
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Groenten & fruit
+
+  - name: Broccoli
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: stuk
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Groenten & fruit
+
+  - name: Courgette
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 3
+      eenheid: stuk
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Groenten & fruit
+
+  - name: Spitskool
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: stuk
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Groenten & fruit
+
+  - name: Chinese kool
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: stuk
+      frequency: wekelijks
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Zuurkool
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: zak
+      frequency: wekelijks
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Koriander
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: bosje
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Groenten & fruit
+
+  - name: Basilicum
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: pot
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Groenten & fruit
+
+  - name: Voorgesneden
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: zak
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Groenten & fruit
+
+  - name: Rucola
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: zak
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Groenten & fruit
+
+  - name: Raapsteel
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: bos
+      frequency: wekelijks
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Snijbiet
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: bos
+      frequency: wekelijks
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Prei
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 2
+      eenheid: stuk
+      frequency: wekelijks
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Stamppotgroenten
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: zak
+      frequency: wekelijks
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Tomaten
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 4
+      eenheid: stuk
+      frequency: wekelijks
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Appels
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 4
+      eenheid: stuk
+      frequency: wekelijks
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Citroen
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: stuk
+      frequency: maandelijks
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Kaas
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: stuk
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Zuivel & vriezer
+
+  - name: Kaas voor rasp
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: stuk
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Overig
+
+  - name: Melk
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 4
+      eenheid: pak
+      frequency: telkens
+    shopping:
+      categories:
+        - Zuivel & vriezer
+
+  - name: Melk M
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: pak
+      frequency: telkens
+    shopping:
+      categories:
+        - Zuivel & vriezer
+
+  - name: Karnemelk
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: pak
+      frequency: telkens
+    shopping:
+      categories:
+        - Zuivel & vriezer
+
+  - name: Kwark
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: beker
+      frequency: telkens
+    shopping:
+      categories:
+        - Zuivel & vriezer
+
+  - name: Yoghurt
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: beker
+      frequency: telkens
+    shopping:
+      categories:
+        - Zuivel & vriezer
+
+  - name: Crème fraiche
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: bekertje
+      frequency: telkens
+    shopping:
+      categories:
+        - Zuivel & vriezer
+
+  - name: Boter
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: pakje
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Zuivel & vriezer
+
+  - name: Sperziebonen
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: zak
+      frequency: telkens
+    shopping:
+      categories:
+        - Zuivel & vriezer
+
+  - name: Spinazie
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: zak
+      frequency: telkens
+    shopping:
+      categories:
+        - Zuivel & vriezer
+
+  - name: Bloemkool
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: zak
+      frequency: telkens
+    shopping:
+      categories:
+        - Zuivel & vriezer
+
+  - name: Zoete aardappel
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: zak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Zuivel & vriezer
+
+  - name: Italiaanse kruiden
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: zakje
+
+  - name: Limoenblad
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: zakje
+      frequency: heelsoms
+    shopping:
+      categories:
+        - Overig
+
+  - name: Rood fruit
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: zak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Zuivel & vriezer
+
+  - name: Gehakt
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: zak
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Vlees & eieren
+
+  - name: Kip
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 2
+      eenheid: zak
+      frequency: telkens
+    shopping:
+      categories:
+        - Vlees & eieren
+
+  - name: Hamburger
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 2
+      eenheid: stuk
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Vlees & eieren
+
+  - name: Zalm
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 8
+      eenheid: moot
+      frequency: wekelijks
+    shopping:
+      categories:
+        - Vlees & eieren
+
+  - name: Eieren
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 15
+      eenheid: stuk
+      frequency: telkens
+    shopping:
+      categories:
+        - Vlees & eieren
+
+  - name: Brood Ekoplaza
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: stuk
+      frequency: heelsoms
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Wraps (rest)
+    pantry:
+      category: Koelkast en vriezer
+      voorraad: 1
+      eenheid: pak
+      frequency: wekelijks
+
+
+  # ==================================================
+  # GANGKAST
+  # ==================================================
+
+  - name: Bliktomaten
+    pantry:
+      category: Gangkast
+      voorraad: 8
+      eenheid: blik
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Blik & pot & fles
+
+  - name: Tomatenpuree
+    pantry:
+      category: Gangkast
+      voorraad: 2
+      eenheid: blik
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Blik & pot & fles
+
+  - name: Pesto
+    pantry:
+      category: Gangkast
+      voorraad: 2
+      eenheid: pot
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Blik & pot & fles
+
+  - name: Jalapeño
+    pantry:
+      category: Gangkast
+      voorraad: 1
+      eenheid: pot
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Blik & pot & fles
+
+  - name: Sriracha
+    pantry:
+      category: Gangkast
+      voorraad: 1
+      eenheid: fles
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Blik & pot & fles
+
+  - name: Mosterd
+    pantry:
+      category: Gangkast
+      voorraad: 1
+      eenheid: pot
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Blik & pot & fles
+
+  - name: Mayonaise
+    pantry:
+      category: Gangkast
+      voorraad: 1
+      eenheid: pot
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Blik & pot & fles
+
+  - name: Artisjokken
+    pantry:
+      category: Gangkast
+      voorraad: 1
+      eenheid: blik
+      frequency: heelsoms
+    shopping:
+      categories:
+        - Blik & pot & fles
+
+  - name: Vis blik
+    pantry:
+      category: Gangkast
+      voorraad: 2
+      eenheid: blik
+      frequency: heelsoms
+    shopping:
+      categories:
+        - Vlees & eieren
+
+  - name: Rookworst
+    pantry:
+      category: Gangkast
+      voorraad: 2
+      eenheid: stuk
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Vlees & eieren
+
+  - name: Bonen
+    pantry:
+      category: Gangkast
+      voorraad: 2
+      eenheid: pot
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Blik & pot & fles
+
+  - name: Witte bonen
+    pantry:
+      category: Gangkast
+      voorraad: 2
+      eenheid: pot
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Blik & pot & fles
+
+  - name: Kikkererwten
+    pantry:
+      category: Gangkast
+      voorraad: 2
+      eenheid: pot
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Blik & pot & fles
+
+  - name: Sojamelk
+    pantry:
+      category: Gangkast
+      voorraad: 2
+      eenheid: pak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Strooikaas
+    pantry:
+      category: Gangkast
+      voorraad: 1
+      eenheid: busje
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Zuivel & vriezer
+
+  - name: Balsamico
+    pantry:
+      category: Gangkast
+      voorraad: 1
+      eenheid: fles
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Blik & pot & fles
+
+  - name: Ketjap
+    pantry:
+      category: Gangkast
+      voorraad: 1
+      eenheid: fles
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Blik & pot & fles
+
+  - name: Sojasaus
+    pantry:
+      category: Gangkast
+      voorraad: 1
+      eenheid: fles
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Blik & pot & fles
+
+  - name: Oestersaus
+    pantry:
+      category: Gangkast
+      voorraad: 1
+      eenheid: fles
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Blik & pot & fles
+
+  - name: Sambal
+    pantry:
+      category: Gangkast
+      voorraad: 1
+      eenheid: pot
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Blik & pot & fles
+
+  - name: Miso
+    pantry:
+      category: Gangkast
+      voorraad: 1
+      eenheid: pot
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Blik & pot & fles
+
+  - name: Santen
+    pantry:
+      category: Gangkast
+      voorraad: 1
+      eenheid: pakje
+      frequency: heelsoms
+    shopping:
+      categories:
+        - Overig
+
+  - name: Pindakaas
+    pantry:
+      category: Gangkast
+      voorraad: 1
+      eenheid: pot
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Blik & pot & fles
+
+  - name: Tahin
+    pantry:
+      category: Gangkast
+      voorraad: 1
+      eenheid: pot
+      frequency: maandelijks
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Azijn
+    pantry:
+      category: Gangkast
+      voorraad: 1
+      eenheid: fles
+      frequency: maandelijks
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Olijfolie
+    pantry:
+      category: Gangkast
+      voorraad: 1
+      eenheid: fles
+      frequency: maandelijks
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Lijnzaadolie
+    pantry:
+      category: Gangkast
+      voorraad: 1
+      eenheid: fles
+      frequency: maandelijks
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Koffie
+    pantry:
+      category: Gangkast
+      voorraad: 1
+      eenheid: zak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Overig
+
+  - name: Koffiefilters
+    pantry:
+      category: Gangkast
+      voorraad: 1
+      eenheid: doosje
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Overig
+
+
+  # ==================================================
+  # GEDROOGD, NOTEN, ZADEN ETC.
+  # ==================================================
+
+  - name: Pasta penne
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 2
+      eenheid: zak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Granen & noten en zo
+
+  - name: Pasta fussili
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 2
+      eenheid: zak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Granen & noten en zo
+
+  - name: Pasta macaroni
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 2
+      eenheid: zak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Granen & noten en zo
+
+  - name: Lasagne vellen
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 2
+      eenheid: pak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Granen & noten en zo
+
+  - name: Rijst
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 1
+      eenheid: zak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Granen & noten en zo
+
+  - name: Bulgur
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 1
+      eenheid: zak
+      frequency: heelsoms
+    shopping:
+      categories:
+        - Overig
+
+  - name: Gierst
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 1
+      eenheid: zak
+      frequency: heelsoms
+    shopping:
+      categories:
+        - Overig
+
+  - name: Noedels
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 3
+      eenheid: pak
+      frequency: heelsoms
+    shopping:
+      categories:
+        - Overig
+
+  - name: Linzen
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 1
+      eenheid: zak
+    shopping:
+      categories:
+        - Granen & noten en zo
+
+  - name: Taco chips
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 1
+      eenheid: zak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Granen & noten en zo
+
+  - name: Wraps
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 1
+      eenheid: pak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Granen & noten en zo
+
+  - name: Walnoten
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 1
+      eenheid: zak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Granen & noten en zo
+
+  - name: Cashewnoten
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 1
+      eenheid: zak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Granen & noten en zo
+
+  - name: Pecannoten
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 1
+      eenheid: zak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Granen & noten en zo
+
+  - name: Pistache
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 1
+      eenheid: zak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Granen & noten en zo
+
+  - name: Zonnebloempitten
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 1
+      eenheid: zak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Granen & noten en zo
+
+  - name: Pompoenpitten
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 1
+      eenheid: zak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Granen & noten en zo
+
+  - name: Pijnboompitten
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 1
+      eenheid: zak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Granen & noten en zo
+
+  - name: Roggemeel
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 1
+      eenheid: zak
+      frequency: heelsoms
+
+  - name: Tarwe-/speltmeel
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 1
+      eenheid: zak
+      frequency: heelsoms
+
+  - name: Boekweitmeel
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 1
+      eenheid: zak
+      frequency: heelsoms
+
+  - name: Rijstvlokken
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 1
+      eenheid: zak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Havermout
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 1
+      eenheid: zak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Rozijnen
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 1
+      eenheid: zak
+      frequency: heelsoms
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Abrikozen
+    pantry:
+      category: Gedroogd, noten, zaden etc.
+      voorraad: 1
+      eenheid: zak
+      frequency: heelsoms
+    shopping:
+      categories:
+        - EKOPLAZA
+
+
+  # ==================================================
+  # OVERIG
+  # ==================================================
+
+  - name: Kattenvoer
+    pantry:
+      category: Overig
+      voorraad: 1
+      eenheid: zak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Overig
+
+  - name: Kattenbrokjes
+    pantry:
+      category: Overig
+      voorraad: 8
+      eenheid: bakje
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Overig
+
+  - name: Speculaas
+    pantry:
+      category: Overig
+      voorraad: 1
+      eenheid: stuk
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Overig
+
+  - name: Sprits
+    pantry:
+      category: Overig
+      voorraad: 1
+      eenheid: stuk
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Overig
+
+  - name: Koekjes overig
+    pantry:
+      category: Overig
+      voorraad: 1
+      eenheid: stuk
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Overig
+
+  - name: Chocola 100%
+    pantry:
+      category: Overig
+      voorraad: 2
+      eenheid: reep
+      frequency: maandelijks
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Chocola 85%
+    pantry:
+      category: Overig
+      voorraad: 1
+      eenheid: reep
+      frequency: maandelijks
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Kamille
+    pantry:
+      category: Overig
+      voorraad: 2
+      eenheid: zak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Toiletpapier
+    pantry:
+      category: Overig
+      voorraad: 1
+      eenheid: pak
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Overig
+
+  - name: Handzeep
+    pantry:
+      category: Overig
+      voorraad: 1
+      eenheid: zak
+      frequency: heelsoms
+    shopping:
+      categories:
+        - Overig
+
+  - name: Afwasmiddel
+    pantry:
+      category: Overig
+      voorraad: 1
+      eenheid: fles
+      frequency: heelsoms
+    shopping:
+      categories:
+        - Overig
+
+  - name: Handschoenen
+    pantry:
+      category: Overig
+      voorraad: 1
+      eenheid: zak
+      frequency: heelsoms
+    shopping:
+      categories:
+        - Overig
+
+  - name: Vuilniszakken
+    pantry:
+      category: Overig
+      voorraad: 1
+      eenheid: rol
+      frequency: heelsoms
+    shopping:
+      categories:
+        - Overig
+
+
+  # ==================================================
+  # KRUIDEN
+  # ==================================================
+
+  - name: Garam masala fijn
+    pantry:
+      category: Kruiden
+      voorraad: 1
+      eenheid: zakje
+      frequency: heelsoms
+    shopping:
+      categories:
+        - Overig
+
+  - name: Garam masala grof
+    pantry:
+      category: Kruiden
+      voorraad: 1
+      eenheid: zakje
+      frequency: heelsoms
+    shopping:
+      categories:
+        - Overig
+
+  - name: Peperkorrels
+    pantry:
+      category: Kruiden
+      voorraad: 1
+      eenheid: zakje
+      frequency: heelsoms
+
+  - name: Paprika poeder
+    pantry:
+      category: Kruiden
+      voorraad: 1
+      eenheid: zakje
+      frequency: heelsoms
+    shopping:
+      categories:
+        - EKOPLAZA
+
+  - name: Chilivlokken 1
+    pantry:
+      category: Kruiden
+      voorraad: 1
+      eenheid: zakje
+      frequency: heelsoms
+
+  - name: Bouillon
+    pantry:
+      category: Kruiden
+      voorraad: 1
+      eenheid: potje
+      frequency: heelsoms
+    shopping:
+      categories:
+        - EKOPLAZA
+
+
+  # ==================================================
+  # VERZORGING
+  # ==================================================
+
+  - name: Tandpasta
+    pantry:
+      category: Verzorging
+      voorraad: 2
+      eenheid: tube
+      frequency: heelsoms
+    shopping:
+      categories:
+        - Verzorging & gezondheid
+
+  - name: Tandenstokers
+    pantry:
+      category: Verzorging
+      voorraad: 1
+      eenheid: pakje
+      frequency: heelsoms
+    shopping:
+      categories:
+        - Verzorging & gezondheid
+
+  - name: Oordopjes
+    pantry:
+      category: Verzorging
+      voorraad: 1
+      eenheid: pakje
+      frequency: heelsoms
+    shopping:
+      categories:
+        - Verzorging & gezondheid
+
+  - name: Neusdruppels
+    pantry:
+      category: Verzorging
+      voorraad: 1
+      eenheid: flesje
+      frequency: heelsoms
+    shopping:
+      categories:
+        - Verzorging & gezondheid
+
+  - name: Paracetamol
+    pantry:
+      category: Verzorging
+      voorraad: 1
+      eenheid: pakje
+      frequency: heelsoms
+    shopping:
+      categories:
+        - Verzorging & gezondheid
+
+  - name: Saridon
+    pantry:
+      category: Verzorging
+      voorraad: 1
+      eenheid: pakje
+      frequency: heelsoms
+    shopping:
+      categories:
+        - Verzorging & gezondheid
+
+  - name: Baking soda
+    pantry:
+      category: Verzorging
+      voorraad: 1
+      eenheid: doosje
+      frequency: heelsoms
+    shopping:
+      categories:
+        - Overig
+
+  - name: Vaseline
+    pantry:
+      category: Verzorging
+      voorraad: 1
+      eenheid: blikje
+      frequency: heelsoms
+    shopping:
+      categories:
+        - Verzorging & gezondheid
+
+  - name: Quetiapine
+    pantry:
+      category: Verzorging
+      voorraad: 1
+      eenheid: doosje
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Verzorging & gezondheid
+
+  - name: Macrogol
+    pantry:
+      category: Verzorging
+      voorraad: 1
+      eenheid: pot
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Verzorging & gezondheid
+
+
+  # ==================================================
+  # ZELF MAKEN
+  # ==================================================
+
+  - name: Brood
+    pantry:
+      category: Zelf maken
+      voorraad: 2
+      eenheid: stuk
+      frequency: wekelijks
+      homemade: true
+    shopping:
+      categories:
+        - Zelf maken
+
+  - name: Dressing
+    pantry:
+      category: Zelf maken
+      voorraad: 1
+      eenheid: pot
+      frequency: wekelijks
+      homemade: true
+    shopping:
+      categories:
+        - Zelf maken
+
+  - name: Notenpasta
+    pantry:
+      category: Zelf maken
+      voorraad: 2
+      eenheid: pot
+      frequency: maandelijks
+      homemade: true
+    shopping:
+      categories:
+        - Zelf maken
+
+  - name: Pindasaus
+    pantry:
+      category: Zelf maken
+      voorraad: 2
+      eenheid: bakjes
+      frequency: wekelijks
+      homemade: true
+    shopping:
+      categories:
+        - Zelf maken
+
+  - name: Masala, gestampt
+    pantry:
+      category: Zelf maken
+      voorraad: 1
+      eenheid: potje
+      frequency: maandelijks
+      homemade: true
+    shopping:
+      categories:
+        - Zelf maken
+
+  - name: Chilivlokken 2
+    pantry:
+      category: Zelf maken
+      voorraad: 2
+      eenheid: 1 potje
+      frequency: heelsoms
+      homemade: true
+    shopping:
+      categories:
+        - Zelf maken
+
+  - name: Peper gemalen
+    pantry:
+      category: Zelf maken
+      voorraad: 1
+      eenheid: potje
+      frequency: heelsoms
+      homemade: true
+    shopping:
+      categories:
+        - Zelf maken
+
+  - name: Gesn.groenten
+    pantry:
+      category: Zelf maken
+      voorraad: 1
+      eenheid: bak
+      frequency: wekelijks
+      homemade: true
+    shopping:
+      categories:
+        - Zelf maken
+
+  - name: Baking soda 1
+    pantry:
+      category: Zelf maken
+      voorraad: 1
+      eenheid: blikje
+      frequency: heelsoms
+      homemade: true
+    shopping:
+      categories:
+        - Zelf maken
+
+  - name: Baking soda 2
+    pantry:
+      category: Zelf maken
+      voorraad: 1
+      eenheid: blikje
+      frequency: heelsoms
+      homemade: true
+    shopping:
+      categories:
+        - Zelf maken
+
+
+  # ==================================================
+  # OPMAKEN
+  # ==================================================
+
+  - name: Sojabonen
+    pantry:
+      category: Opmaken
+      voorraad: 3
+      eenheid: zak
+
+  - name: Mungbonen
+    pantry:
+      category: Opmaken
+      voorraad: 1
+      eenheid: zak
+
+  - name: Erwten
+    pantry:
+      category: Opmaken
+      voorraad: 0.5
+      eenheid: zak
+
+  - name: Black eyed beans
+    pantry:
+      category: Opmaken
+      voorraad: 0.5
+      eenheid: zak
+
+  - name: Bruine bonen
+    pantry:
+      category: Opmaken
+      voorraad: 1
+      eenheid: zak
+
+  - name: Linzen 2
+    pantry:
+      category: Opmaken
+      voorraad: 3
+      eenheid: zak
+
+  - name: Quinoa
+    pantry:
+      category: Opmaken
+      voorraad: 3
+      eenheid: zak
+
+  - name: Zilvervl.rijst
+    pantry:
+      category: Opmaken
+      voorraad: 0.5
+      eenheid: zak
+
+  - name: Zwarte rijst
+    pantry:
+      category: Opmaken
+      voorraad: 0.5
+      eenheid: zak
+
+  - name: Kokos
+    pantry:
+      category: Opmaken
+      voorraad: 2
+      eenheid: zak
+
+  - name: Hazelnoten
+    pantry:
+      category: Opmaken
+      voorraad: 1
+      eenheid: zak
+
+  - name: Tarwekiemen
+    pantry:
+      category: Opmaken
+      voorraad: 3
+      eenheid: zak
+
+  - name: Graanvlokken
+    pantry:
+      category: Opmaken
+      voorraad: 3
+      eenheid: zak
+
+  - name: Paddenstoelen
+    pantry:
+      category: Opmaken
+      voorraad: 1
+      eenheid: zak
+
+  - name: Olijven
+    pantry:
+      category: Opmaken
+      voorraad: 3
+      eenheid: potje
+
+  - name: Gedr.toaat
+    pantry:
+      category: Opmaken
+      voorraad: 1
+      eenheid: zakje
+
+  - name: Koek/kruidnoten
+    pantry:
+      category: Opmaken
+      voorraad: 1
+      eenheid: zak
