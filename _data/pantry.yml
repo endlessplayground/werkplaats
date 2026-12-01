@@ -88,6 +88,9 @@
     - name: Kaas
       voorraad: 1
       eenheid: stuk
+    - name: Kaas voor rasp
+      voorraad: 1
+      eenheid: stuk
     - name: Melk
       voorraad: 4
       eenheid: pak
