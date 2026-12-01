@@ -191,9 +191,12 @@ const productRijKleuren = [
   "avocado",
   "hamburger",
   "zalm",
+  "kaas-voor-rasp",
   "gehakt",
   "dressing",
+  "pindasaus",
   "gesn-groenten",
+  "wraps-rest"
   ], 
 kleur: "wekelijks"
   },
@@ -239,7 +242,7 @@ kleur: "wekelijks"
   "pasta-macaroni",
   "lasagne-vellen",
   "rijst",
-  "linzen",
+/*  "linzen", */
   "taco-chips",
   "wraps",
   "walnoten",
