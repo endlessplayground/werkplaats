@@ -157,6 +157,9 @@ const productRijKleuren = [
   "crème-fraiche",
   "kip",
   "eieren",
+  "sperziebonen",
+  "spinazie",
+  "bloemkool",
 ], 
     kleur: "telkens"
   },
@@ -205,9 +208,6 @@ kleur: "wekelijks"
     producten: [
   "citroen",
   "kaas",
-  "sperziebonen",
-  "spinazie",
-  "bloemkool",
   "boter",
   "zoete-aardappel",
   "rood-fruit",
