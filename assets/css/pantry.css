@@ -180,6 +180,7 @@ tr[hidden] {
 tr[data-product="brood"] td:first-child::after,
 tr[data-product="dressing"] td:first-child::after,
 tr[data-product="notenpasta"] td:first-child::after,
+tr[data-product="pindasaus"] td:first-child::after,
 tr[data-product="masala-gestampt"] td:first-child::after,
 tr[data-product="chilivlokken-2"] td:first-child::after,
 tr[data-product="peper-gemalen"] td:first-child::after,
