@@ -34,6 +34,15 @@
 
     const categoryNames = Object.keys(categories);
 
+const restIndex = categoryNames.indexOf("Rest");
+const zelfMakenIndex = categoryNames.indexOf("Zelf maken");
+
+if (restIndex !== -1 && zelfMakenIndex !== -1) {
+    const temp = categoryNames[restIndex];
+    categoryNames[restIndex] = categoryNames[zelfMakenIndex];
+    categoryNames[zelfMakenIndex] = temp;
+}
+
     function findCategory(name) {
         const product = products.find(product => product.name === name);
         const productCategories = product?.shopping?.categories || [];
