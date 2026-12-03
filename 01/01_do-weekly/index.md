@@ -44,7 +44,7 @@ window.itemListConfig = {
     "__DIVIDER__",
     "Zondag", "Rondom bank", "Ontbijt 2",
     "__DIVIDER__",
-    "Extra…"
+    "Extra…", "Sas"
     ]
     }
 };

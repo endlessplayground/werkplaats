@@ -35,6 +35,7 @@ window.itemListConfig = {
     "Boodschappen",
     "Klusje",
     "Praktisch en Admin",
+    "Vitamines",
     "__DIVIDER__",
     "Middag",
     "Was",
@@ -47,7 +48,7 @@ window.itemListConfig = {
 ],
 "Extra…": [    
     "Plus!", "Mail", "Planten", "Voorraadlijst",
-    "Rondom bed", "Werktas", "Rondom bank", "Bed verschonen", "Koelkast", "Trappen en vloeren", "Vriezer"
+    "Rondom bed", "Werktas", "Rondom bank", "Bed verschonen", "Koelkast", "Trappen en vloeren", "Vriezer", "Brooddeeg"
 ],
 "Later…": ["En!", "HR: Vrije dagen VdV?!", "Beschikbaarheid HS", "Pakketje terugbrengen", "Bed verschonen + elektrische deken", "Voorradenlijst"
 ]
