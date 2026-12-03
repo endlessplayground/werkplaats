@@ -21,14 +21,15 @@ huishouden2:
     image: /assets/images/devil.svg
 
 boodschappen:
-  - title: Super 1
-    url: /02/02_groc-super/
-  - title: Super 2
+  - title: Bood schap pen
     url: /02/02_groc-super-new/
-  - title: Voor raden 1
-    url: /02/02_groc-pantry/
-  - title: Voor raden 2
+    up: true
+  - title: Di versen
+    url: /02/02_groc-div/
+    up: true
+  - title: Voor raden
     url: /02/02_groc-products-new/
+    up: true
 
 kalender:
   - title: Over zicht
