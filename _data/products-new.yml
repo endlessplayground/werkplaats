@@ -1419,7 +1419,7 @@ products:
   - name: Chilivlokken 2
     pantry:
       category: Zelf maken
-      voorraad: 2
+      voorraad: 1
       eenheid: 1 potje
       frequency: heelsoms
       homemade: true
