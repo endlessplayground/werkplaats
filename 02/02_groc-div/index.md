@@ -29,7 +29,7 @@ category: groceries
 window.itemListConfig = {
     storageKey: "groc-div",
     customCategory: "Rest",
-    textOnlyCategories: ["Bol.com", "Kringloop"],
+    textOnlyCategories: ["Bol.com", "Kringloop", "Markt"],
 
     categories: {
     "Markt": [
@@ -40,9 +40,6 @@ window.itemListConfig = {
     ],
     "Toko": [
         "Ketjap", "Sojasaus", "Oestersaus", "Sambal", "Limoenblad", "Noedels", "Santen"
-    ],
-    "Drogist & apotheek": [
-        "Oordopjes", "Neusdruppels", "Pijnstillers", "Tandenstokers", "Macrogol", "Quetiapine"
     ],
     
     "Kringloop": [],
