@@ -483,8 +483,8 @@ products:
   - name: Eieren
     pantry:
       category: Koelkast en vriezer
-      voorraad: 15
-      eenheid: stuk
+      voorraad: 2
+      eenheid: doos
       frequency: telkens
     shopping:
       categories:
