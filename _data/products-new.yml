@@ -473,8 +473,8 @@ products:
   - name: Zalm
     pantry:
       category: Koelkast en vriezer
-      voorraad: 8
-      eenheid: moot
+      voorraad: 2
+      eenheid: zak
       frequency: wekelijks
     shopping:
       categories:
@@ -536,6 +536,16 @@ products:
     pantry:
       category: Gangkast
       voorraad: 2
+      eenheid: pot
+      frequency: maandelijks
+    shopping:
+      categories:
+        - Blik & pot & fles
+
+  - name: Kappertjes
+    pantry:
+      category: Gangkast
+      voorraad: 1
       eenheid: pot
       frequency: maandelijks
     shopping:
@@ -1556,7 +1566,7 @@ products:
       voorraad: 3
       eenheid: potje
 
-  - name: Gedr.toaat
+  - name: Gedr.tomaat
     pantry:
       category: Opmaken
       voorraad: 1
