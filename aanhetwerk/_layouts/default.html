@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+
+  <title>{{ page.title }} | {{ site.title }}</title>
+
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+
+<body>
+
+  <div class="header-background"></div>
+
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="site-header-centered">
+        <img src="{{ '/assets/images/yvon.svg' | relative_url }}" alt="Yvon" class="yvon">
+        <img src="{{ '/assets/images/sollicitatie.svg' | relative_url }}" alt="Op sollicitatie" class="sollicitatie">
+      </div>
+    </div>
+  </header>
+
+  <div class="ik-holder">
+    <div class="ik-space"><img src="{{ '/assets/images/ik.svg' | relative_url }}" alt="Ik"></div>
+  </div>
+
+
+  <div class="site-layout">
+
+    <nav class="site-nav" aria-label="Hoofdnavigatie">
+      <ul>
+        {% for item in site.data.navigation %}
+          <li>
+          <a href="{{ item.url | relative_url }}"
+            {% if page.url == item.url %}aria-current="page"{% endif %}>
+            {{ item.title }}
+          </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </nav>
+
+    <main class="content-panel">
+      <div class="content-inner">
+        {{ content }}
+      </div>
+    </main>
+
+  </div>
+
+  <div class="plant-holder">
+    <div class="plant-space"><img src="{{ '/assets/images/plant.svg' | relative_url }}" alt="Plant"></div>
+  </div>
+
+
+
+  <footer class="site-footer">
+    <!--<div class="site-footer-inner">
+      <p>&copy; {{ site.time | date: '%Y' }} {{ site.title }}. Alle rechten voorbehouden.</p>
+    </div>-->
+  </footer>
+
+</body>
+</html>

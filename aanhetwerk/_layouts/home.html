@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  
+{% include head.html %}
+
+<body class="{{ page.category | default: 'default' }}">
+
+  <div class="phone-screen">
+
+{% include header.html %}
+
+    <main class="home-main">
+      {{ content }}
+    </main>
+
+    <footer>
+<!--<img src="{{ '/assets/images/home.svg' | relative_url }}">-->
+
+<nav class="footer-menu" aria-label="Quick links" style="transform: scale(1.5); padding-right: 22px; margin-top: -46px;">
+  <a href="https://endlessplayground.github.io/huismusopavontuur/" class="footer-tile">
+    <div>
+      <img src="{{ '/assets/images/ik.svg' | relative_url }}">
+    </div>
+  </a>
+</nav>
+</footer>
+
+  </div>
+</body>
+</html>

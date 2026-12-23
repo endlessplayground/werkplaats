@@ -1,0 +1,233 @@
+---
+---
+@use "abstracts/variables";
+
+/* Basic reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: rgb(20, 153, 132);
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 18px;
+}
+
+.site-layout {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+p {
+  font-family: "Alegreya Sans", sans-serif;
+  margin-bottom: 4px;
+  line-height: 1.5;
+}
+
+h1, h2, h3, h4, h5, h6 {
+font-style: italic;
+}
+
+.header-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: variables.$header-height;
+  background: #292929;
+  border-bottom: 3px solid #de2a72;
+  z-index: 8;
+}
+
+/* Header */
+.site-header {
+  position: fixed;
+  display: flex;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: variables.$header-height;
+  z-index: 18;
+}
+
+.site-header-inner {
+  position: relative;
+  display: flex;
+  flex-direction:row;
+  width: variables.$content-width;
+  height: variables.$header-height;
+  margin-left: calc(variables.$margin-left - 3% + 36px);
+  justify-content: center;
+  /* background-color: #cee54f; */
+}
+
+.site-header-centered {
+  position: relative;
+  /* background-color: #f96b9a6c !important; */
+  width: 100%;
+  max-width: 600px;
+  min-width: 560px;
+  display: flex;
+}
+
+.yvon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -10;
+}
+
+.sollicitatie {
+  position: absolute;
+  top: 0;
+  right: 20px;
+  filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.4));
+  z-index: 1000;
+}
+
+/* Navigation */
+.site-nav {
+  position: fixed;
+  top: 100px;
+  right: calc(100% - variables.$margin-left - 33px);
+  width: 250px;
+  height: 100%;
+  max-height: variables.$nav-height;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin: 0;
+  z-index: 120;
+}
+
+.site-nav ul {
+  list-style: none;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.site-nav li {
+  margin-bottom: 4px;
+}
+
+.site-nav a {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: 190px;
+  height: 64px;
+  padding-right: 30px;
+  text-align: right;
+  text-decoration: none;
+  color: #292929;
+  font-size: 1.43rem;
+  font-weight: 500;
+  font-style: italic;
+  letter-spacing: 1px;
+  color: rgb(255, 255, 255);
+}
+
+/* The circle */
+.site-nav a::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  top: 53%;
+  transform: translateY(-50%);
+  width: variables.$circle-size;
+  height: variables.$circle-size;
+  border-radius: 50%;
+  background: rgb(80, 221, 226);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+/* Active link */
+.site-nav a[aria-current="page"]::after {
+  transform: translateY(-50%) scale(1.18);
+  background: rgb(246, 94, 121);
+}
+
+/* Content */
+.content-panel {
+  position: relative;
+  width: variables.$content-width;
+  height: calc(100vh - variables.$header-height);
+  min-width: 500px;
+  margin: variables.$header-height auto 0;
+  margin-left: variables.$margin-left;
+  background: rgb(245, 242, 226);
+  overflow-y: auto;
+}
+
+.content-inner {
+  width: 75%;
+  max-width: 440px;
+  min-width: 360px;
+  padding: 0px;
+  margin: 44px auto;
+  visibility: visible;
+  /* background: rgba(255, 255, 255, 0.6); */
+}
+
+.plant-holder {
+  position: absolute;
+  left: 50%;
+  margin-left: -23%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 40px;
+  width: calc(variables.$content-width);
+  bottom: 0;
+  z-index: 10000;
+}
+
+.plant-space {
+  bottom: 0;
+  margin-right: -110%;
+}
+
+.plant-space img {
+  width: 250px;
+}
+
+.ik-holder {
+  position: absolute;
+  left: 50%;
+  margin-left: -23%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: auto;
+  width: calc(variables.$content-width);
+  top: 3px;
+  z-index: 12;
+}
+
+.ik-space {
+  bottom: 0;
+  margin-right: -100%;
+}
+
+.ik-space img {
+  width: 116px;
+}
+
+.site-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: #ed2e64;
+  z-index: 10;
+}
